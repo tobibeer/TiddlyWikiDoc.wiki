@@ -1,3 +1,0 @@
-* [[Tenets]]
-* [[Process]]
-* [[Style]]
